@@ -56,7 +56,7 @@
 
 ![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab1/Documentation/program-5.PNG)
 
-![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab1/Documentation/program-5.1.PNG)
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab1/Documentation/png5.PNG)
 
 ![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab1/Documentation/program-5.2.PNG)
 
