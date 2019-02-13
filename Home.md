@@ -5,7 +5,7 @@
 ## 2.Tarun Teja Kasturi (Class ID-11)
 ## 3.Pavan Kumar Chongala (Class ID-04)
 # Objective:The main objective of this lab-1 is to know about basic concepts of python such as tuples,Object oriented concepts,web scraping,Union etc.
-# Video link:
+# Video link:[Video Link](https://youtu.be/H_gY0sNzGYE)
 ## Task-1:To compute the net amount of a bank account based a transaction log from console input.
 ### For this first make net amount to be zero and using conditional statements if user make deposit then it would be added to net amount otherwise if it is withdraw then amount would be reduced.The Corresponding Code snippet along with output shown below.
 **Finding of net bank amount:**
