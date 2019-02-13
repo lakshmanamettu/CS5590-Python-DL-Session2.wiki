@@ -1,6 +1,7 @@
-# Lab-1 Python
+# Lab-1 Python and Deep learning
+# Name of the instructor:Dr.Lee
 # Lab ID-6
-# Team Members                 
+# Team Members:                 
 ## 1.Lakshmana Kumar Mettu (Class ID-16)
 ## 2.Tarun Teja Kasturi (Class ID-11)
 ## 3.Pavan Kumar Chongala (Class ID-04)
