@@ -39,7 +39,69 @@
 
 **Observations On Task1:** 1. In above task EDA is applied on train dataset and did label encoding to convert string to float data type and removed some columns not related to target class and replace the null values with mean which were explained in the code snippets. 2.After applying various classification algorithms ,based on the accuracy we can say that Navie bayes is efficient than KNN and SVM model which are explained in the code snippets and video.
 
-### Task:2 
+### Task:2 Applying K-means on the data set and visualize the clusters using seaborn and Reporting which K is the best using the elbow method also Evaluation with silhouette score for unsupervised approaches. 
 
+**Code Snippets along with comments**
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/code2.1.PNG)
 
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/code2.2.PNG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/code2.3.PNG)
+
+**Output Snippets along with graphs plotted using seaborn and k means graph**
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/output2.1.PNG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/output2.2.PNG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/output2.3.PNG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/output2.4.PNG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/output2.5.PNG)
+
+**Observations on task-2:**As we were plotted elbow graph done by elbow method shown in the code snippet also shown the k-means graph.Coming to the best value of 'k' ,As the k value increases the silhouette score increased and at a particular value again it starts decreasing.Hence the best value of K for this customer data set is K=6 , corresponding score is 0.4520 .It is about Task-2.
+
+### Task-3:Saving text file from given url ,performing NLP techniques such are a. Read the data from a file b. Tokenize the text into words and apply lemmatization technique on each word. c. Find all the trigrams for the words. d. Extract the top 10 of the most repeated trigrams based on their count. e. Go through the text in the file f. Find all the sentences with the most repeated tri-gramsg. Extract those sentences and concatenate h. Print the concatenated result.
+
+**Code snippets along with comments are given below**
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/code3.1.1.PNG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/code3.1.PNG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/code3.2.PNG)
+
+**Output Snippets:**
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/output3.1.PNG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/output3.2.PNG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/output3.3.PNG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/output3.4.PNG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/output3.5.PNG)
+
+### Task-4:To Create Multiple Regression by Diabetes  dataset also (we did on train dataset) also Evaluate the model using RMSE and R2 and provide report on improvement before and after the EDA.
+
+**Code snippets along with comments:**
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/code4.1fordiabetes.PNG)
+
+**Code for train dataset before and after EDA**
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/code4.2fortraindata.PNG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/code4.3.PNG)
+
+**Output Snippets:**
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/output4.1fordiabetes.PNG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/output4.1beforeEDA.PNG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Lab2/Documentation/output4.2aftereda.PNG)
+
+**Observations on Task-4** In Task-4 we did multiple regression on diabetes dataset as well as train dataset .AS diabetes data does not contain any null values so we get same RMSE and R2 score before and after EDA,where as coming to train data we obtained Variance as 0.40 and R2 score as O.19 before EDA and after EDA these are changed to 0.14 and 0.14 which are shown in above snippets and explained in the video. 
 
