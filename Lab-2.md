@@ -105,3 +105,5 @@
 
 **Observations on Task-4** In Task-4 we did multiple regression on diabetes dataset as well as train dataset .AS diabetes data does not contain any null values so we get same RMSE and R2 score before and after EDA,where as coming to train data we obtained Variance as 0.40 and R2 score as O.19 before EDA and after EDA these are changed to 0.14 and 0.14 which are shown in above snippets and explained in the video. 
 
+### References:https://www.w3resource.com/python-exercises
+               https://www.coursera.org/specializations/python?utm_source=gg&utm_medium=sem&campaignid=300366907&adgroupid=34186056677&device=c&keyword=coursera%20python&matchtype=e&network=g&devicemodel=&adpostion=1t1&creativeid=273185019772&hide_mobile_promo&gclid=Cj0KCQjwjpjkBRDRARIsAKv-0O3wmS5LaF_0wweCqW3FixnCjS7kZzbZnrt9zuQyzrtAoWRLhBVIj9IaAl7GEALw_wcB
