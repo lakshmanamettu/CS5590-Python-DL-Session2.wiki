@@ -47,6 +47,37 @@ Task-1:Build a Sequential model using keras to implement Linear Regression with 
 
 ![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/O1.5.JPG)
 
+## Task2:Implemeting Logistic Regressionon on Heart Disease UCI Dataset 
+Code snippets and output observations by varying hyper parameters as well as optimization and activation types are given below.
+ 
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c2.1.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c2.2.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/o2.1.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/g2.1.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c2.3.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/02.3.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/g2.2.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c2.4.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/g2.3.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/o2.4.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/o2.5.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/T2.1.JPG)
+
+
+
+
+
 
 
 
