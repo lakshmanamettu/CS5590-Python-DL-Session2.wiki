@@ -11,7 +11,15 @@
 
 ## Documentation[Documentation here](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/tree/master/Deep%20Learning/Lab-3/Documentation)
 
-## Video Link[link here](https://drive.google.com/drive/folders/1EbHTf5L7v9PhLVybinjgwfbYpyDSrr4K)
+## Video Link [task1](https://youtu.be/tFiF4dsp7ps)
+
+[task2](https://youtu.be/ycYiQer1yyY)
+
+[task3](https://youtu.be/KrPUf74ZiA8)
+
+[task4](https://youtu.be/x0hBImhPHhM)
+
+[Task5&6](https://youtu.be/1ZdPIyesZLw)
 
 
 
