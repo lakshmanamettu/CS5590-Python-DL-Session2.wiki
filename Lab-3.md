@@ -74,6 +74,87 @@ Code snippets and output observations by varying hyper parameters as well as opt
 
 ![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/T2.1.JPG)
 
+### Task-3:Image classification using CNN on 10 monkey species dataset
+We had completed the classification fir given data and labeled with their names.Corresponding snippets are given below.
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c3.1.JPG) 
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c3.2.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c3.3.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c3.4.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c3.5.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c3.6.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c3.7.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c3.8.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c3.9.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c3.10.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c3.11.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c3.12.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c3.13.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c3.14.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c3.15.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c3.16.JPG)
+
+Observations:We labeled species as n0,n1,....n9.And achieved validation accuracy as 98.5%.
+
+### Task4: Text classification using CNN:
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c4.1.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c4.2.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c4.3.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c4.4.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c4.5.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c4.6.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c4.7.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c4.8.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c3.16.JPG)
+
+### Task-5: Text classification Using LSTM model on sentiment reviews dataset
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c5.1.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c5.2.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c5.3.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c5.4.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c5.5.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c5.6.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c5.7.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c5.8.JPG)
+
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c5.9.JPG)
+
+
+
+
+
 
 
 
