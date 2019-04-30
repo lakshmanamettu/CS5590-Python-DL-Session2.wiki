@@ -151,6 +151,16 @@ Observations:We labeled species as n0,n1,....n9.And achieved validation accuracy
 
 ![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c5.9.JPG)
 
+![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/blob/master/Deep%20Learning/Lab-3/Documentation/c5.10.JPG)
+
+### Task-6: Comparision of CNN and LSTM on text classification for sentiment reviews data
+As above outputs are showing that CNN has 98% accuracy where as LSTM has 95% accuracy on same dataset for the epochs size four.Hence CNN has right hand compared to LSTM slightly but not major change .
+
+### References:
+                https://towardsdatascience.com/
+                https://www.kaggle.com/datasets
+                https://www.google.com/search?q=tensorboard+keras&oq=tensorbiard&aqs=chrome.4.69i57j0l5.11936j1j7&sourceid=chrome&ie=UTF-8
+
 
 
 
